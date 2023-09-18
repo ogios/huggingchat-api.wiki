@@ -19,7 +19,7 @@ Customized thread queue, every task takes a thread which consumes a lot of resou
 Creates a `CoroutineLoop` which includes a single `thread` and an `event_loop` runs within it.  
 Every task associated with http request is going to be wrapped as a workflow and then submitted to the event_loop.
 
-## Others words
+# Others words
 This project is now maintained by [myself](https://github.com/ogio) only, there maybe some delay of the new feature and bug fix, feel free to contribute PRs.  
 I've spent 2 days reconstructing the main part of the code, learned a lot of async coding in Python, but still, i may do something in the wrong way, please report it to me if you find it, thanks.
 
