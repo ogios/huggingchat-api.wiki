@@ -1,7 +1,6 @@
 Welcome to the huggingchat-api wiki!  
 Here we gonna talk about the release after `v0.0.2.0`.
 
-> [!NOTE]  
 > There're a lot of changes made in `v0.0.2.0`,   
 > If the problem occurred after updating, please downgrade to `v0.0.1.6`.
 
