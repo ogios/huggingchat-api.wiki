@@ -1,19 +1,19 @@
 # Migrate to asyncio
-The plan was actually to just simply change every request related method to async,  
-but once it's done, it means that the users should code in async way too,  
-which may cause troubles for those who already using my package in their code and also may be unfriendly to some Pythoners.  
+The plan was actually to just change every request-related method to async,  
+but once it's done, it means that the users should code in the async way too,  
+which may cause troubles for those who already implemented my package into their code and may be unfriendly to use for some Pythoners.  
 
-So I decided to separate them by creating a thread to run event loop, and the async functions will be wrapped with `Workflow` to be submitted to that loop.  
+And that's why I decided to separate them by running a event loop in a new thread, the async functions will be wrapped with `Workflow` to be submitted and run in that loop.  
 For more detail, please see [CoroutineLoop.py](https://github.com/ogios/huggingchat-api/blob/main/hugchat_api/core/CorotineLoop.py)
 
-please be aware, provide `wait=False` to that method is required if you want a Future to be returned since every `wait` is defaulted to `True` 
+Be aware that provide `wait=False` to that method is necessary if you want a Future to be returned since `wait` in every function is defaulted to `True` 
 
 # Future
-Like ES6 Promise, `asyncio.run_coroutine_threadsafe` returns an object called `Future`.  
+Very much similar to ES6 Promise, `asyncio.run_coroutine_threadsafe` returns an object called `Future`.  
 You can check whether the submitted task is done by running `future.done()`.  
 
-Task done successfully, `future.result()` will give you the result async funtion returns.  
-Task met some error, running `future.result()` won't give you the result but raises that Exception, but it can be avoided by calling `err = future.exception()` to check if there is an Exception raised, then decide what is the next step.  
+Task done successfully, `future.result()` will gives you the result async funtion returns.  
+Task met some error, running `future.result()` won't give you the result but raises that Exception, this can be avoided by calling `err = future.exception()` to check if there is an Exception raised, then decide what is the next step.  
 
 Example:
 ```python
