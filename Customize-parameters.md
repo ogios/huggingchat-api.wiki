@@ -68,6 +68,8 @@ defaults:
 stream=True
 ```
 
+**Not recommended to change `stream` since the response is different and the parse method may fail to function.**
+
 
 # Usage
 
