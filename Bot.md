@@ -52,7 +52,7 @@ No `Future` returns but `Message` which continuously updating web search process
 def updateTitle(self, conversation_id: str, wait: bool = True) -> Future | str
 ```
 Get conversation summary.  
-the conversation's title in `self.conversations` will be updated as well. Normally it will be called after the first chat of the new message.  
+the conversation's title in `self.conversations` will be updated as well. Normally it will be called after the first chat of the new conversation.  
 Method returns a [Future](https://docs.python.org/3.10/library/concurrent.futures.html?highlight=future#concurrent.futures.Future) `(wait=False)` or the title string
 
 ## Create Conversation
