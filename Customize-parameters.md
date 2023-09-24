@@ -1,6 +1,9 @@
-You can see it in `hugchat_api.core.config`.  
+
+# Warning⚠️
+**Customizing parameters are not allowed anymore, please ignore this page**
 
 # Properties
+You can see it in `hugchat_api.core.config`.    
 please install `dataclasses_json` using `pip` which converts a dataclass to json
 ## ModelConfig 
 **Manages model parameters**
