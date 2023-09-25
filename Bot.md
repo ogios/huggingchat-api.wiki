@@ -10,7 +10,7 @@ HUG = HuggingChat()
 bot = HUG.getBot(<email>, <cookies>, <model?>)
 ```
 Param `model` is a string represents which model to be used, and it defaults to `ListBots.OPENASSISTENT_30B_XOR`   
-You can find all available models under `hugchat_api.core.ListBots`.
+You can find all available models under `[hugchat_api.core.ListBots](https://github.com/ogios/huggingchat-api/blob/main/hugchat_api/core/ListBots.py)`.
 
 
 # Properties
@@ -43,6 +43,8 @@ def chat(
     custom_data: RequestData | None = None,
 ) -> Message | None
 ```
+> customize parameters is no longer supprted by huggingface.co/chat, but the old request body can still get through it.  
+
 Create a chat workflow and submit it to the asyncio loop.  
 `custom_data` supports customized parameters such as `max_new_tokens` `top_k` etc...  
 No `Future` returns but `Message` which continuously updating web search process and stream message.   
