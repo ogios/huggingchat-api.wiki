@@ -1,4 +1,4 @@
-# ⚠️ This is an under testing feature, with no guarantees that it work 100% percent.
+# ⚠️ This is an under testing feature, with no guarantee that it works
 The prompt style for each model is different from one another, collected from huggingface. 
 
 - `PromptFalcon` for `tiiuae/falcon-180B-chat`
