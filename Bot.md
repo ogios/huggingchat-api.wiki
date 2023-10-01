@@ -10,7 +10,7 @@ HUG = HuggingChat()
 bot = HUG.getBot(<email>, <cookies>, <model?>)
 ```
 Param `model` is a string represents which model to be used, and it defaults to `ListBots.OPENASSISTENT_30B_XOR`   
-You can find all available models under `[hugchat_api.core.ListBots](https://github.com/ogios/huggingchat-api/blob/main/hugchat_api/core/ListBots.py)`.
+You can find all available models under [`hugchat_api.core.ListBots`](https://github.com/ogios/huggingchat-api/blob/main/hugchat_api/core/ListBots.py).
 
 
 # Properties
@@ -48,6 +48,20 @@ def chat(
 Create a chat workflow and submit it to the asyncio loop.  
 `custom_data` supports customized parameters such as `max_new_tokens` `top_k` etc...  
 No `Future` returns but `Message` which continuously updating web search process and stream message.   
+
+## System Prompt
+```python
+def setSystemPrompt(
+    self, model: str, prompt: str, wait: bool = True
+) -> Union[Future, None]:
+
+def setSystemPrompts(
+    self, prompts: dict[str, str], wait: bool = True
+) -> Union[Future, None]:
+```
+Set system prompt for the given mdoel, it works globally.  
+For `model: str`, please see [`hugchat_api.core.ListBots`](https://github.com/ogios/huggingchat-api/blob/main/hugchat_api/core/ListBots.py)
+
 
 ## Update Title
 ```python
