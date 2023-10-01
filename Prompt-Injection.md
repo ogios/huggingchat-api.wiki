@@ -1,4 +1,8 @@
 # ⚠️ This is an under testing feature, with no guarantee that it works
+
+> There's the official custom prompt api for the models, thus no needed for this.
+
+
 The prompt style for each model is different from one another, collected from huggingface. 
 
 - `PromptFalcon` for `tiiuae/falcon-180B-chat`
